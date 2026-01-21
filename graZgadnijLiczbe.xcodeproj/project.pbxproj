@@ -20,6 +20,7 @@
 
 /* Begin PBXFileReference section */
 		87202F022F21865F00F067A5 /* graZgadnijLiczbe */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = graZgadnijLiczbe; sourceTree = BUILT_PRODUCTS_DIR; };
+		87202F0C2F21933E00F067A5 /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +45,7 @@
 		87202EF92F21865F00F067A5 = {
 			isa = PBXGroup;
 			children = (
+				87202F0C2F21933E00F067A5 /* readme.md */,
 				87202F042F21865F00F067A5 /* graZgadnijLiczbe */,
 				87202F032F21865F00F067A5 /* Products */,
 			);
